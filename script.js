@@ -3,18 +3,27 @@
 // ============================================
 const projects = [
   {
-    id: 'bms-48v',
-    title: '48V Smart BMS (14S Li-ion)',
-    category: 'pcb',
-    tags: ['Altium Designer', 'STM32G4', 'CAN-FD', '6-Layer PCB'],
-    summary: 'High-current battery management system with active cell balancing and isolated CAN telemetry.',
+    id: 'bq25750-bms',
+    title: 'BQ25750-Based Battery Management System',
+    category: 'Hardware Development',
+    tags: ['BQ25750',
+      'Hardware Development',
+      'Circuit Design',
+      'RDSO Standards',
+      'PCB Testing',
+      'Soldering',
+      'BOM Preparation'],
+    summary: 'Hardware development and circuit design of a battery management and charging system using the BQ25750 IC, following applicable RDSO standards.',
     specs: {
-      'Stackup': '6-Layer, 2oz Copper',
-      'MCU / AFE': 'STM32G474 + BQ76952',
-      'Current': '100A Continuous / 150A Peak',
-      'Interfaces': 'Isolated CAN-FD, UART, SMBus'
+      'Controller IC': 'BQ25750',
+      'Domain': 'Battery Management / Charging',
+      'Design': 'Hardware & Circuit Design',
+      'Standards': 'RDSO Standards',
+      'Testing': 'Hardware Testing & Validation',
+      'Assembly': 'PCB Soldering',
+      'Documentation': 'BOM Preparation'
     },
-    details: 'Led end-to-end schematic capture, high-current polygon routing, and bring-up. Implemented low-side MOSFET protection array, 6-zone NTC sensing, and passed IEC 61000-4-2 ESD pre-compliance.'
+    details: 'Involved in hardware development and circuit design, PCB soldering, hardware testing and validation, and Bill of Materials (BOM) preparation. Project development and testing were carried out following applicable RDSO standards.'
   },
   {
     id: 'lora-node',
@@ -58,19 +67,30 @@ const projects = [
     },
     details: 'Developed a responsive LVGL touchscreen UI, resilient offline queue, and real-time order-to-kitchen synchronization over MQTT.'
   },
+
   {
-    id: 'modbus-logger',
-    title: 'Industrial Modbus RTU Data Logger',
-    category: 'pcb',
-    tags: ['KiCad', 'RS-485', 'STM32F4', 'SDIO'],
-    summary: 'DIN-rail isolated RS-485 gateway polling up to 32 factory PLCs with microSD failover logging.',
+    id: 'rdso-hooter',
+    title: 'RDSO-Compliant Hooter System',
+    category: 'Hardware Development',
+    tags: [
+      'RDSO Standards',
+      'NA555 Timer',
+      '12V / 24V',
+      'Speaker',
+      'LED Indication',
+      'Hardware Testing'
+    ],
+    summary: 'Developed a universal 12V/24V hooter system with audio output and four blinking LED indicators using an NE555 timer IC.',
     specs: {
-      'Isolation': '2.5 kVrms RS-485 & Power',
-      'Input Power': '9–36V DC Industrial',
-      'Storage': 'Industrial microSD (FAT32)',
-      'Enclosure': 'DIN-Rail ABS IP40'
+      'Input Voltage': '12V / 24V',
+      'Timer IC': 'NA555',
+      'Audio Output': 'Speaker',
+      'Visual Indication': '4 LEDs',
+      'LED Operation': 'Blinking',
+      'Standards': 'RDSO Standards',
+      'Work': 'Hardware Development & Testing'
     },
-    details: 'Designed robust TVS surge protection, wide-input buck converter, and watchdog-supervised firmware for 24/7 factory uptime.'
+    details: 'Worked on hardware development, circuit design, component soldering and testing of a 12V/24V compatible hooter system. Implemented speaker-based audio output and four blinking LED indicators using an NA555 timer IC. Verified consistent operating behaviour at both input voltage levels following applicable RDSO standards.'
   },
   {
     id: 'hil-test-jig',
