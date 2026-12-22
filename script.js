@@ -80,7 +80,7 @@ const projects = [
       'LED Indication',
       'Hardware Testing'
     ],
-    summary: 'Developed a universal 12V/24V hooter system with audio output and four blinking LED indicators using an NE555 timer IC.',
+    summary: 'Developed a universal 12V/24V hooter system with audio output and four blinking LED indicators using an NA555 timer IC.',
     specs: {
       'Input Voltage': '12V / 24V',
       'Timer IC': 'NA555',
